@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rbx-audit"
+version = "0.1.0"
+description = "Audit Roblox XML model/place files (.rbxmx/.rbxlx) for unanchored parts, flickering duplicate geometry, local texture paths, and scripts before import."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["roblox", "rbxmx", "rbxlx", "studio", "audit", "cli"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Games/Entertainment",
+]
+
+[project.scripts]
+rbx-audit = "rbx_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
